@@ -9,7 +9,7 @@ text entry for the make.fun bounty u-aldy998-the-funniest-excuse-for-skipping-a-
 ## Run it
 
 ```sh
-{run}
+mkdir -p /tmp/mfout && MAKEFUN_OUTPUT_DIR=/tmp/mfout node main.ts && cat /tmp/mfout/entry.txt
 ```
 
 ---
